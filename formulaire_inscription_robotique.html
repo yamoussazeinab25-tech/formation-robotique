@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inscription - Formation Robotique ESSI x SARATECH</title>
+<style>
+  :root {
+    --navy: #0a2a5e;
+    --blue: #1a73c1;
+    --green: #1f9d55;
+    --orange: #f28c1e;
+    --light-bg: #f4f7fb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--light-bg);
+    color: #1c1c1c;
+    padding: 20px;
+  }
+  .container {
+    max-width: 640px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 24px rgba(10,42,94,0.15);
+  }
+  .header {
+    background: linear-gradient(135deg, var(--navy), var(--blue));
+    color: #fff;
+    padding: 28px 24px;
+    text-align: center;
+  }
+  .header h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+    letter-spacing: 0.5px;
+  }
+  .header p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+  }
+  .badge {
+    display: inline-block;
+    margin-top: 10px;
+    background: var(--orange);
+    color: #fff;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+  }
+  form {
+    padding: 26px 24px 30px;
+  }
+  fieldset {
+    border: none;
+    padding: 0;
+    margin: 0 0 22px;
+  }
+  legend {
+    font-weight: bold;
+    color: var(--navy);
+    font-size: 15px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid var(--green);
+    padding-bottom: 4px;
+    width: 100%;
+  }
+  label {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #333;
+    margin: 12px 0 5px;
+  }
+  input, select, textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cfd8e3;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #fafcff;
+  }
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--blue);
+    background: #fff;
+  }
+  .row {
+    display: flex;
+    gap: 12px;
+  }
+  .row > div { flex: 1; }
+  .submit-btn {
+    width: 100%;
+    background: var(--green);
+    color: #fff;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s;
+  }
+  .submit-btn:hover { background: #187c43; }
+  .note {
+    font-size: 12px;
+    color: #666;
+    margin-top: 14px;
+    text-align: center;
+  }
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    padding: 14px;
+    background: #f1f4f9;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🚀 Aventure dans la Robotique</h1>
+      <p>Systèmes Embarqués & Data — ESSI x SARATECH Academy</p>
+      <span class="badge">10 - 20 ANS · PLACES LIMITÉES</span>
+    </div>
+
+    <form action="https://formsubmit.co/contact@essiniger.net" method="POST">
+      <!-- Configuration FormSubmit -->
+      <input type="hidden" name="_subject" value="Nouvelle inscription - Formation Robotique ESSI/SARATECH">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+
+      <fieldset>
+        <legend>Informations de l'enfant / apprenant</legend>
+
+        <div class="row">
+          <div>
+            <label for="nom">Nom *</label>
+            <input type="text" id="nom" name="Nom" required>
+          </div>
+          <div>
+            <label for="prenom">Prénom *</label>
+            <input type="text" id="prenom" name="Prénom" required>
+          </div>
+        </div>
+
+        <div class="row">
+          <div>
+            <label for="age">Âge *</label>
+            <input type="number" id="age" name="Âge" min="10" max="20" required>
+          </div>
+          <div>
+            <label for="sexe">Sexe</label>
+            <select id="sexe" name="Sexe">
+              <option value="Masculin">Masculin</option>
+              <option value="Féminin">Féminin</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="niveau">Niveau scolaire / classe</label>
+        <input type="text" id="niveau" name="Niveau scolaire" placeholder="Ex : 3ème, Terminale...">
+      </fieldset>
+
+      <fieldset>
+        <legend>Informations du parent / tuteur</legend>
+
+        <label for="parent">Nom complet du parent / tuteur *</label>
+        <input type="text" id="parent" name="Nom du parent" required>
+
+        <div class="row">
+          <div>
+            <label for="tel">Téléphone *</label>
+            <input type="tel" id="tel" name="Téléphone" placeholder="+227 ..." required>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="Email">
+          </div>
+        </div>
+
+        <label for="ville">Ville / Quartier</label>
+        <input type="text" id="ville" name="Ville" placeholder="Niamey, ...">
+      </fieldset>
+
+      <fieldset>
+        <legend>Informations complémentaires</legend>
+        <label for="motivation">Pourquoi souhaitez-vous inscrire votre enfant ? (optionnel)</label>
+        <textarea id="motivation" name="Motivation" rows="3"></textarea>
+      </fieldset>
+
+      <button type="submit" class="submit-btn">📩 Envoyer l'inscription</button>
+      <p class="note">En soumettant ce formulaire, vos informations seront envoyées directement à contact@essiniger.net</p>
+    </form>
+
+    <div class="footer">
+      Laboratoire STEM - ESSI, Niamey (Niger) · +227 80 28 27 26 / 88 33 00 90
+    </div>
+  </div>
+</body>
+</html>
